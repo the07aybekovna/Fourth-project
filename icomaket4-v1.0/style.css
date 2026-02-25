@@ -1,0 +1,51 @@
+@font-face {
+  font-family: 'icomaket4';
+  src:  url('fonts/icomaket4.eot?abhhnd');
+  src:  url('fonts/icomaket4.eot?abhhnd#iefix') format('embedded-opentype'),
+    url('fonts/icomaket4.ttf?abhhnd') format('truetype'),
+    url('fonts/icomaket4.woff?abhhnd') format('woff'),
+    url('fonts/icomaket4.svg?abhhnd#icomaket4') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icomaket4-"], [class*=" icomaket4-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomaket4' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icomaket4-user:before {
+  content: "\e971";
+}
+.icomaket4-rocket:before {
+  content: "\e9a5";
+}
+.icomaket4-eye:before {
+  content: "\e9ce";
+}
+.icomaket4-mail:before {
+  content: "\ea83";
+}
+.icomaket4-instagram:before {
+  content: "\ea92";
+}
+.icomaket4-twitter:before {
+  content: "\ea96";
+}
+.icomaket4-youtube:before {
+  content: "\ea9d";
+}
+.icomaket4-tux:before {
+  content: "\eabd";
+}

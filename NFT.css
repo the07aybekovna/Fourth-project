@@ -1,0 +1,863 @@
+* {
+  padding: 0;
+  margin: 0;
+  outline: none;
+}
+
+.join-box__subtitle, .howworks-main__title, .more-NFTs-pictures__title, .categories-pictures__text, .creators__name, .collection__mini-title, .site-header__photo-title {
+  font-family: "Work Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.site-header {
+  width: 1, 280px;
+  height: 804px;
+  background-color: #2B2B2B;
+  display: flex;
+  flex-direction: column;
+}
+.site-header__header {
+  width: 1, 280px;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-header__logo {
+  width: 243.41px;
+  height: 32px;
+  margin-left: 45px;
+  display: flex;
+  justify-content: space-evenly;
+  color: #FFFFFF;
+  font-family: "Space Mono", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+.site-header__logo-img {
+  width: 32px;
+  height: 32px;
+}
+.site-header__menu {
+  width: 607px;
+  height: 60px;
+  margin-right: 45px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.site-header__menu-text {
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.site-header__menu-item {
+  width: 152px;
+  height: 60px;
+  border-radius: 20px;
+  background-color: #A259FF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.site-header__icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  color: #FFFFFF;
+}
+.site-header__main {
+  width: 1, 280px;
+  height: 704px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.site-header__information {
+  width: 510px;
+  height: 544px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.site-header__title {
+  width: 510px;
+  height: 222px;
+  text-align: left;
+  font-family: "Work Sans", sans-serif;
+  font-size: 67px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.site-header__sub-title {
+  width: 510px;
+  height: 105px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+.site-header__info-item {
+  width: 224px;
+  height: 60px;
+  border-radius: 20px;
+  background-color: #A259FF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.site-header__views {
+  width: 510px;
+  height: 77px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-header__views-item {
+  width: 150px;
+  height: 77px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.site-header__views-number {
+  font-family: "Space Mono", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.site-header__views-text {
+  font-family: "Work Sans", sans-serif;
+  font-size: 23.99px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+.site-header__photo {
+  width: 510px;
+  height: 510px;
+  margin-left: 40px;
+  position: relative;
+  border-radius: 20px;
+  background-color: #3B3B3B;
+}
+.site-header__photo-title {
+  position: absolute;
+  top: 421px;
+  left: 20px;
+}
+.site-header__photo-img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  position: absolute;
+  top: 461px;
+  left: 20px;
+}
+.site-header__main-img {
+  width: 510px;
+  height: 401px;
+  position: absolute;
+  top: 0;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+}
+.site-header__photo-subtitle {
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #FFFFFF;
+  position: absolute;
+  top: 466px;
+  left: 50px;
+}
+
+.site-main {
+  width: 1, 280px;
+  height: 5, 557px;
+  background-color: #2B2B2B;
+}
+
+.howworks-titles__title, .more-NFTs-titles__title, .categories__title, .creators__title, .collection__title {
+  font-family: "Work Sans", sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.howworks-titles__subtitle, .more-NFTs-titles__subtitle, .creators__subtitle, .collection__subtitle {
+  font-family: "Work Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+
+.collection {
+  width: 1, 280px;
+  height: 836px;
+  padding: 80px;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.collection__titles {
+  width: 1, 46px;
+  height: 91px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  margin-bottom: 60px;
+  position: absolute;
+  left: 160px;
+}
+.collection__pictures {
+  width: 1, 50px;
+  height: 525px;
+  display: flex;
+  gap: 30px;
+  position: absolute;
+  top: 250px;
+}
+.collection__item {
+  width: 330px;
+  height: 525px;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.collection__f-img {
+  width: 330px;
+  height: 330px;
+  border-radius: 20px;
+}
+.collection__s-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+}
+.collection__box {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  background-color: #A259FF;
+  text-align: center;
+  line-height: 100px;
+  font-family: "Space Mono", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.collection__mini-subtitle {
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #FFFFFF;
+  position: absolute;
+  top: 513px;
+  left: 28px;
+}
+.collection__l-img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  position: absolute;
+  top: 510px;
+}
+
+.site-footer__input, .site-footer__text, .join-box__input, .howworks-main__text, .magic-main__avatext, .more-NFTs-pictures__subtitle, .creators__number, .creators__sales, .creators__mini-box {
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+
+.creators {
+  width: 1, 280px;
+  height: 1, 85px;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #2B2B2B;
+}
+.creators-titles {
+  width: 1, 50px;
+  height: 91px;
+  background-color: #A259FF;
+  position: relative;
+  position: absolute;
+  top: -170px;
+  left: 160px;
+}
+.creators__title {
+  width: 703px;
+  height: 46px;
+  position: absolute;
+  left: 0;
+  right: 100px;
+  top: 10px;
+}
+.creators__subtitle {
+  width: 703px;
+  height: 46px;
+  margin-top: 20px;
+  position: absolute;
+  left: 0;
+  right: 100px;
+  top: 40px;
+}
+.creators-btn {
+  width: 247px;
+  height: 60px;
+  border-radius: 20px;
+  border: 2px solid #A259FF;
+  text-align: center;
+  line-height: 60px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+  position: absolute;
+  left: 800px;
+  bottom: 10px;
+}
+.creators__icon {
+  width: 20px;
+  height: 20px;
+  color: #A259FF;
+}
+.creators-pictures {
+  width: 1, 50px;
+  height: 774px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+}
+.creators__container {
+  width: 1, 50px;
+  height: 238px;
+  display: flex;
+  gap: 30px;
+}
+.creators__box {
+  width: 240px;
+  height: 238px;
+  background-color: #3B3B3B;
+  border-radius: 20px;
+  position: relative;
+}
+.creators__mini-box {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  background-color: #2B2B2B;
+  color: #858584;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+.creators__img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  position: absolute;
+  left: 60px;
+  top: 30px;
+}
+.creators__name {
+  position: absolute;
+  top: 170px;
+  left: 70px;
+}
+.creators__sales {
+  color: #858584;
+  position: absolute;
+  top: 200px;
+  left: 40px;
+}
+.creators__number {
+  color: #FFFFFF;
+  position: absolute;
+  top: 200px;
+  left: 130px;
+}
+
+.categories {
+  width: 1, 280px;
+  height: 928px;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.categories__title {
+  width: 1, 50px;
+  height: 46px;
+  line-height: 46px;
+  color: #FFFFFF;
+  margin-bottom: 50px;
+  position: absolute;
+  top: 90px;
+  left: 160px;
+}
+.categories-container {
+  width: 1, 50px;
+  height: 316px;
+  display: flex;
+  gap: 30px;
+}
+.categories-pictures {
+  width: 1, 50px;
+  height: 662px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  position: absolute;
+  top: 200px;
+}
+.categories-pictures__box {
+  width: 240px;
+  height: 316px;
+  background-color: #3B3B3B;
+  border-radius: 20px;
+  position: relative;
+}
+.categories-pictures__img {
+  width: 240px;
+  height: 240px;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.categories-pictures__text {
+  position: absolute;
+  top: 260px;
+  left: 15px;
+}
+
+.more-NFTs {
+  width: 1, 280px;
+  height: 780px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.more-NFTs-titles {
+  width: 1050px;
+  height: 91px;
+  margin-bottom: 15px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.more-NFTs-titles__title {
+  margin-bottom: 25px;
+}
+.more-NFTs-titles__btn {
+  width: 187px;
+  height: 60px;
+  border: 2px solid #A259FF;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 850px;
+  bottom: 15px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.more-NFTs-titles__icon {
+  width: 9px;
+  height: 9px;
+  color: #A259FF;
+  margin-right: 20px;
+}
+.more-NFTs-pictures {
+  width: 1050px;
+  height: 469px;
+  display: flex;
+  justify-content: space-between;
+}
+.more-NFTs-pictures__box {
+  width: 330px;
+  height: 469px;
+  border-radius: 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background-color: #3B3B3B;
+}
+.more-NFTs-pictures__img {
+  width: 330px;
+  height: 296px;
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+  float: left;
+}
+.more-NFTs-pictures__title {
+  margin-left: 8px;
+}
+.more-NFTs-pictures__subtitle {
+  position: absolute;
+  left: 45px;
+  bottom: 80px;
+}
+.more-NFTs-pictures__container {
+  width: 270px;
+  height: 43px;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 50px;
+}
+.more-NFTs-pictures__item {
+  width: 135px;
+  height: 43px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.more-NFTs-pictures__ceriy {
+  font-family: "Space Mono", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #858584;
+}
+.more-NFTs-pictures__ETH {
+  font-family: "Space Mono", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #FFFFFF;
+}
+.more-NFTs-pictures__avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-left: 8px;
+}
+
+.magic {
+  width: 1, 280px;
+  height: 640px;
+  background-image: url("./images-2/a6f43f9350c73503d13e1fe1a0e3277804ef1192.png");
+  background-size: cover;
+  box-shadow: 0 -300px 1000px #A259FF inset;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.magic-main {
+  width: 755px;
+  height: 220px;
+  margin-bottom: 20px;
+}
+.magic-main__avabox {
+  width: 151px;
+  height: 44px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3B3B3B;
+}
+.magic-main__img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.magic-main__title {
+  font-family: "Work Sans", sans-serif;
+  font-size: 51px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.magic-main__btn {
+  width: 198px;
+  height: 60px;
+  border-radius: 20px;
+  background-color: #FFFFFF;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.magic-main__icon {
+  width: 20px;
+  height: 20px;
+  color: #A259FF;
+  margin-right: 8px;
+}
+.magic-main__btntext {
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+.magic-timer {
+  width: 295px;
+  height: 144px;
+  border-radius: 20px;
+  padding: 30px;
+  background-color: rgba(59, 59, 59, 0.5019607843);
+  -webkit-backdrop-filter: blur(10);
+          backdrop-filter: blur(10);
+  margin-bottom: 20px;
+}
+.magic-timer__text {
+  font-family: "Space Mono", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+.magic-timer__box {
+  width: 235px;
+  height: 46px;
+  display: flex;
+  justify-content: space-between;
+}
+.magic-timer__bold {
+  font-family: "Space Mono", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  font-style: bold;
+  color: #FFFFFF;
+  margin-top: 10px;
+}
+.magic-timer__item {
+  width: 235px;
+  height: 10px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.howworks {
+  width: 1, 280px;
+  height: 738px;
+  display: flex;
+  flex-direction: column;
+  background-color: #2B2B2B;
+}
+.howworks-titles {
+  width: 1050px;
+  height: 91px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  margin-left: 145.5px;
+  margin-top: 80px;
+}
+.howworks-main {
+  width: 1050px;
+  height: 439px;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 145.5px;
+  margin-top: 25px;
+  gap: 30px;
+}
+.howworks-main__box {
+  width: 330px;
+  height: 439px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #3B3B3B;
+  border-radius: 20px;
+  text-align: center;
+}
+.howworks-main__img {
+  width: 250px;
+  height: 250px;
+}
+.howworks-main__text {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.join {
+  width: 1, 280px;
+  height: 550px;
+  background-color: #2B2B2B;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.join-box {
+  width: 1050px;
+  height: 430px;
+  background-color: #3B3B3B;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  border-radius: 20px;
+}
+.join-box__img {
+  width: 425px;
+  height: 310px;
+  border-radius: 20px;
+}
+.join-box__item {
+  width: 425px;
+  height: 272px;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+}
+.join-box__title {
+  font-family: "Work Sans", sans-serif;
+  font-size: 38px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.join-box__input {
+  width: 234px;
+  height: 60px;
+  border-radius: 20px;
+  line-height: 60px;
+  padding-left: 10px;
+  background-color: #FFFFFF;
+  color: #000;
+}
+.join-box__btn {
+  width: 211px;
+  height: 60px;
+  border-radius: 20px;
+  background-color: #A259FF;
+  z-index: 1;
+  position: absolute;
+  left: 210px;
+  bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.join-box__btn-text {
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-left: 10px;
+}
+.join-box__icon {
+  font-size: 30px;
+  background-color: #FFFFFF;
+  color: #A259FF;
+  border-radius: 50%;
+}
+
+.site-footer {
+  width: 1, 280px;
+  height: 334px;
+  background-color: #3B3B3B;
+  padding: 60px 100px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.site-footer__box {
+  height: 184px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.site-footer__logo {
+  width: 243.41px;
+  height: 32px;
+  display: flex;
+  justify-content: space-around;
+}
+.site-footer__img {
+  width: 32px;
+  height: 32px;
+}
+.site-footer__title {
+  font-family: "Space Mono", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.site-footer__text {
+  color: #CCCCCC;
+}
+.site-footer__icon {
+  font-size: 32px;
+  color: #858584;
+}
+.site-footer__icon-box {
+  width: 158px;
+  height: 32px;
+  display: flex;
+  justify-content: space-between;
+}
+.site-footer__bottom {
+  width: 1120.41px;
+  height: 33px;
+  border-top: 1px solid #858584;
+  padding-top: 20px;
+  font-family: "Work Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #CCCCCC;
+}
+.site-footer__input {
+  width: 234px;
+  height: 60px;
+  border-radius: 20px;
+  line-height: 60px;
+  padding-left: 10px;
+  background-color: #FFFFFF;
+  color: #000;
+}
+.site-footer__btn {
+  width: 211px;
+  height: 60px;
+  border-radius: 20px;
+  background-color: #A259FF;
+  z-index: 1;
+  position: absolute;
+  left: 210px;
+  bottom: 5px;
+  line-height: 60px;
+  text-align: center;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.site-footer__box:nth-child(1) {
+  width: 327.41px;
+  padding-right: 84px;
+}
+.site-footer__box:nth-child(2) {
+  width: 240px;
+}
+.site-footer__box:nth-child(3) {
+  width: 420px;
+}/*# sourceMappingURL=NFT.css.map */
